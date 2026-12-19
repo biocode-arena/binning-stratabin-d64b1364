@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d64b1364969f8c7af3ce59f879c0b542ce06ff3bd87cf1498d8f4e7413f673fc",
+  "bench": "binning",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T192309530107_binning_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "116402013ddc200541e470102597e4de63b1a6a12517a6eb8a01db77bcc7a2c4",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "StrataBin"
+}
